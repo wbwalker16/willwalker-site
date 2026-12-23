@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Will Walker · data products & governance</title>
+<title>Will Walker · AI operations & data governance</title>
 <meta name="theme-color" content="#050B1F">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -170,6 +170,9 @@ h2.big{margin:0 0 40px;font-size:clamp(44px,8vw,128px);line-height:.88;font-weig
 .aiProof{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:40px}
 .aiProof div{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:22px;padding:22px}
 .aiProof p{margin:0;font-size:15px;line-height:1.5;font-weight:500}
+.aiDemo{margin-top:40px;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#08080B}
+.aiDemo video{display:block;width:100%;height:auto}
+.aiDemo figcaption{padding:14px 20px;font-size:14px;line-height:1.45;background:var(--card);color:var(--ink)}
 
 /* timeline + skills */
 .timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:0;border-top:1.5px solid var(--ink);margin-bottom:70px}
@@ -390,25 +393,30 @@ dialog[open]{animation:pop .5s var(--ease)}
 
 <section id="ai" aria-labelledby="ai-h">
   <div class="wrap">
-    <p class="label">agents, not chatbots</p>
+    <p class="label">ai operations lead · agents, not chatbots</p>
     <h2 class="big stretch" id="ai-h">ai that does work</h2>
     <div class="aiGrid">
       <div class="aiLead">
-        <p class="intro" style="max-width:none">Most teams have tried AI and watched it stall at "neat demo." I set up the layer underneath that makes it stick: agents with real tools, guardrails around what they can touch, and the governance to trust what they produce.</p>
+        <p class="intro" style="max-width:none">I set up teams of AI agents that do real work inside your business, with the controls that let you trust them unattended. Most teams stall at "neat demo." The fix isn't a smarter model. It's operations: one job per agent, hard limits, tests on the output, and alerts when something breaks.</p>
         <p style="font-size:16px;line-height:1.5;margin:0;max-width:560px">I've built with Claude and Claude Code day to day, stood up self-hosted agents on OpenClaw, and wired them to the systems teams already live in. Same principle as the data work: define the job, control the inputs, and make silent failure impossible.</p>
       </div>
       <ul class="stack" aria-label="What I set up">
         <li><span class="stackN">01</span><div><b>agent runtimes</b><p>Claude Code agents and self-hosted OpenClaw agents with scoped permissions, skills, and a clear owner for each job.</p></div></li>
         <li><span class="stackN">02</span><div><b>tools &amp; connections</b><p>MCP servers and connectors into the warehouse, BI layer, docs, and chat, so agents act on real systems instead of pasted text.</p></div></li>
         <li><span class="stackN">03</span><div><b>reusable skills</b><p>Packaged workflows a whole team runs the same way: requirements builders, code reviewers, documentation assistants.</p></div></li>
-        <li><span class="stackN">04</span><div><b>controls &amp; adoption</b><p>Review gates, audit trails, and usage metrics. If nobody reaches for it in week three, it gets fixed or cut.</p></div></li>
+        <li><span class="stackN">04</span><div><b>tests, alerts &amp; controls</b><p>Nightly graded test cases, a watcher that flags any agent that fails or goes quiet, approval gates on anything that sends or publishes, and an audit trail.</p></div></li>
       </ul>
     </div>
     <div class="aiProof">
+      <div><span class="label" style="margin:0 0 8px">running now</span><p>House Key, an iMessage concierge for Open House, built and run by 13 scheduled Claude agents: engineers, a designer, a data engine, a mystery-guest tester and an hourly watcher. Nothing ships without passing 40 test files and my sign-off.</p></div>
       <div><span class="label" style="margin:0 0 8px">shipped</span><p>Claude Code skills for Looker requirements and LookML review, adopted by Finance, Merchandising and Fraud teams.</p></div>
       <div><span class="label" style="margin:0 0 8px">stack</span><p>Claude API · Claude Code · MCP · OpenClaw · BigQuery · Looker · dbt · Python</p></div>
       <div><span class="label" style="margin:0 0 8px">for businesses</span><p>Start with one painful, repetitive workflow. Ship an agent that owns it in weeks, measure the time it gives back, then expand.</p></div>
     </div>
+    <figure class="aiDemo">
+      <video src="/house-key-demo.mp4" poster="/house-key-demo.jpg" controls muted playsinline preload="none"></video>
+      <figcaption>One minute inside the House Key agent team: who's working this hour, ideas the agents pitch, every run logged, and the product they build.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -417,11 +425,12 @@ dialog[open]{animation:pop .5s var(--ease)}
     <p class="label">for consulting</p>
     <h2 class="big stretch" id="sv-h">services</h2>
     <div class="svc">
-      <div><i>01</i><div><h3>bi platform migrations</h3><p style="margin-top:10px">Tableau → Looker, semantic layer design, and the reconciliation controls that make cutover safe.</p></div></div>
-      <div><i>02</i><div><h3>governance &amp; data quality</h3><p style="margin-top:10px">Rule lifecycles, lineage and scorecards run like a product, with owners, releases and adoption.</p></div></div>
-      <div><i>03</i><div><h3>kpi definition workshops</h3><p style="margin-top:10px">Get leaders to agree on what a number means before anyone builds a chart.</p></div></div>
-      <div><i>04</i><div><h3>ai enablement</h3><p style="margin-top:10px">Requirements, code review and documentation assistants that analytics teams keep using.</p></div></div>
-      <div><i>05</i><div><h3>ai infrastructure setup</h3><p style="margin-top:10px">Agents on Claude Code or OpenClaw, MCP connections to your systems, permissions and review gates. Built so your team runs it after I leave.</p></div></div>
+      <div><i>01</i><div><h3>ai operations lead</h3><p style="margin-top:10px">Audit ($3–5K, 1–2 weeks) to pick the 3 best workflows. Agent team setup ($8–20K, 4–6 weeks) with approvals, tests, alerts and a dashboard. Then a fractional retainer ($2–5K/mo) to run and grow it.</p></div></div>
+      <div><i>02</i><div><h3>bi platform migrations</h3><p style="margin-top:10px">Tableau → Looker, semantic layer design, and the reconciliation controls that make cutover safe.</p></div></div>
+      <div><i>03</i><div><h3>governance &amp; data quality</h3><p style="margin-top:10px">Rule lifecycles, lineage and scorecards run like a product, with owners, releases and adoption.</p></div></div>
+      <div><i>04</i><div><h3>kpi definition workshops</h3><p style="margin-top:10px">Get leaders to agree on what a number means before anyone builds a chart.</p></div></div>
+      <div><i>05</i><div><h3>ai enablement</h3><p style="margin-top:10px">Requirements, code review and documentation assistants that analytics teams keep using.</p></div></div>
+      <div><i>06</i><div><h3>ai infrastructure setup</h3><p style="margin-top:10px">Agents on Claude Code or OpenClaw, MCP connections to your systems, permissions and review gates. Built so your team runs it after I leave.</p></div></div>
     </div>
   </div>
 </section>
